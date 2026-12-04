@@ -1,0 +1,286 @@
+
+/* CSS Box Model */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #26364a;
+    background-color: #eef3f8;
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    color: white;
+    padding: 32px 20px;
+    background: linear-gradient(120deg, #173b63, #287b91);
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 8px;
+}
+
+.tagline {
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+    background-color: #102b47;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #287b91;
+}
+
+main {
+    width: 92%;
+    max-width: 1150px;
+    margin: 25px auto;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: center;
+    padding: 30px;
+    margin-bottom: 25px;
+    background-color: white;
+    border: 1px solid #d4e0eb;
+    border-radius: 14px;
+}
+
+.hero-box {
+    padding: 25px;
+    text-align: center;
+    color: #173b63;
+    background-color: #dceeff;
+    border: 2px solid #c4dff4;
+    border-radius: 12px;
+}
+
+.hero-box span {
+    font-size: 50px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    margin-top: 10px;
+    background-color: #168566;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.section {
+    padding: 28px;
+    margin-top: 25px;
+    background-color: white;
+    border: 1px solid #d5e0eb;
+    border-radius: 12px;
+}
+
+.section h2 {
+    color: #173b63;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #168566;
+}
+
+/* Service cards demonstrate the box model */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.service-card {
+    width: 100%;
+    min-height: 390px;
+    padding: 24px;
+    margin: 0;
+    border: 2px solid #d5e0eb;
+    border-radius: 12px;
+    background-color: #f8fbfe;
+}
+
+.service-card h3 {
+    color: #168566;
+    font-size: 21px;
+}
+
+.service-card p {
+    color: #43536a;
+}
+
+.service-card li {
+    margin-bottom: 7px;
+}
+
+.service-card:hover {
+    border-color: #168566;
+    box-shadow: 0 6px 18px #173b6318;
+}
+
+.icon {
+    font-size: 42px;
+    padding: 10px;
+}
+
+.service-link {
+    display: inline-block;
+    padding: 9px 14px;
+    margin-top: 8px;
+    border: 1px solid #168566;
+    border-radius: 6px;
+    color: #168566;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.service-link:hover {
+    color: white;
+    background-color: #168566;
+}
+
+/* Additional facility boxes */
+
+.facility-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.facility {
+    padding: 20px;
+    border-left: 5px solid #287b91;
+    background-color: #f0f6fb;
+    border-radius: 7px;
+}
+
+.facility h3 {
+    margin-top: 0;
+    color: #173b63;
+}
+
+/* Benefits section */
+
+.benefits {
+    background-color: #e7f4f0;
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.benefit-grid div {
+    padding: 18px;
+    border: 1px solid #c3e2d7;
+    border-radius: 9px;
+    background-color: white;
+}
+
+/* Contact form */
+
+.contact form {
+    max-width: 800px;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #b9c8d8;
+    border-radius: 6px;
+    font: inherit;
+    background-color: #fbfdff;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #287b91;
+}
+
+button {
+    padding: 12px 22px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    background-color: #173b63;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #287b91;
+}
+
+footer {
+    padding: 25px;
+    margin-top: 30px;
+    text-align: center;
+    color: white;
+    background-color: #102b47;
+}
+
+/* Responsive layout */
+
+@media (max-width: 800px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .cards,
+    .facility-list,
+    .benefit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section,
+    .hero {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+}
