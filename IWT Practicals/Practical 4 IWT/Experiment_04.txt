@@ -1,0 +1,44 @@
+Experiment No. 4.
+
+Aim:
+To develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Theory:
+A course information webpage presents details of a course in an organised way. HTML provides lists and tables to arrange information clearly, and hyperlinks to move between the parts of the page.
+
+Unordered List (<ul>): Shows items with bullet points. Each item is written inside the <li> tag. It is used when the order of items is not important, for example the features of a course.
+
+Ordered List (<ol>): Shows items with numbers (1, 2, 3 ...). It is used when the order is important, for example the steps to complete a course.
+
+Nested List: A list placed inside the <li> of another list is called a nested list. It is used to show sub-topics, such as the units of a syllabus and the topics inside every unit.
+
+Tables (<table>): Tables show data in rows and columns. Important tags are:
+- <table> - creates the table and border attribute shows the lines.
+- <tr> - defines a table row.
+- <th> - defines a heading cell (bold and centered).
+- <td> - defines a normal data cell.
+- cellpadding and cellspacing - control the space inside and between cells.
+
+Hyperlinks and Navigation Links: The anchor tag <a href="..."> creates a link. When the link points to an id of another element, written as href="#id", it jumps to that section of the same page. A group of such links at the top forms a navigation menu. A mailto: link opens the e-mail program.
+
+In this experiment all these elements are combined to create a complete course information page of B.E. (CSE).
+
+Explanation:
+1. This experiment creates a course information webpage for the B.E. (CSE) programme.
+2. A banner image and the main heading are shown at the top of the page.
+3. The navigation links at the top use the # symbol to jump to different sections of the same page.
+4. The unordered list shows the reasons to choose the course using bullet points.
+5. The ordered list shows the steps to complete the course using numbers.
+6. The subjects table shows the serial number, subject name, code and credits using th and td tags.
+7. The syllabus is written using nested lists, where sub-topics are placed inside the main topics.
+8. A nested ordered list is also used inside the Deployment topic.
+9. The exam scheme table shows the marks of each component, and the last row shows the total marks.
+10. The useful links section contains an external link, an email link and an internal link back to the top.
+
+Conclusion:
+Thus, a course information webpage was created using ordered lists, unordered lists, nested lists, tables, hyperlinks and navigation links. The experiment showed how information can be arranged clearly using lists and tables.
+
+We also learned how internal links help users to move quickly between the sections of a long webpage.
+
+Learning Outcome:
+We learned to create ordered, unordered and nested lists, to design tables with headings and data cells, and to add external, email and internal navigation links.

@@ -1,0 +1,39 @@
+Experiment No. 12.
+
+Aim:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+
+Theory:
+CSS selectors are patterns used to choose the HTML elements that we want to style. Choosing the right selector gives full control over the design of the page.
+
+- Element selector: Selects all elements of a tag name, e.g. h1 { color: blue; }.
+- Class selector: Selects elements with a class attribute. It starts with a dot, e.g. .card { }. Many elements can share one class.
+- ID selector: Selects one unique element using its id. It starts with #, e.g. #special { }.
+- Attribute selector: Selects elements by attribute, e.g. a[target="_blank"] or input[type="text"].
+- Combined selectors: Descendant (.card ul li), child (ul > li), group (h2, h3) and class with element (p.note).
+
+Specificity:
+When two rules apply to the same element, the more specific selector wins. The order of strength is: inline style (strongest), then ID, then class / attribute, then element (weakest). For equal specificity, the rule written later is used. In the experiment #special2 (ID) wins over .note (class).
+
+Inheritance:
+Some properties like color, font-family and font-size are passed from a parent element to its children. For example, if a div has color: darkmagenta, the paragraphs and spans inside it also get the same colour unless they have their own rule.
+
+Explanation:
+1. This experiment creates a student profile page that demonstrates the CSS selectors.
+2. The element selectors style the body, h1, h2, h3 and img tags of the page.
+3. The class selector .card creates the white boxes with a blue left border.
+4. The class .highlight gives a yellow background to the course line.
+5. The ID selectors #special and #student-name style one unique element each.
+6. The last paragraph has both a class and an ID; the ID rule is stronger, so the text appears in teal bold colour (specificity).
+7. The attribute selector colours the link that opens in a new tab in green and gives different borders to the text and email inputs.
+8. The combined selectors .card ul li and ul > li.main-skill make the main skills red and bold.
+9. The group selector h2, h3 applies the Georgia font to both headings.
+10. The last card shows inheritance: the paragraph and the span take colour, style and size from the parent div.
+
+Conclusion:
+Thus, a student profile webpage was created using the element, class, ID, attribute and combined selectors. The experiment also demonstrated specificity and inheritance.
+
+We understood how to choose the correct selector and how the browser decides which rule is applied when more than one rule is present.
+
+Learning Outcome:
+We learned the different types of CSS selectors and understood the concepts of specificity and inheritance.

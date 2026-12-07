@@ -1,0 +1,40 @@
+Experiment No. 13.
+
+Aim:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Theory:
+Every HTML element is treated as a rectangular box by CSS. This is called the CSS Box Model. The box has four parts from inside to outside:
+- Content: The actual text or image of the element.
+- Padding: The space between the content and the border (inside space).
+- Border: The line around the padding and the content.
+- Margin: The space outside the border that separates the element from other elements.
+
+Width, Height and Background:
+The width and height properties set the size of the content box. The background-color and background-image properties set the background of the element.
+
+Box-sizing:
+By default (content-box), padding and border are added to the width, so the real size becomes bigger than the given width. With box-sizing: border-box, the padding and border are included in the width and height, so the size of the card stays exactly as we write it. Because of this, * { box-sizing: border-box; } is used in most websites.
+
+Product Card:
+A product or service card is a small box that contains the image, name, description, price and a button of a product. In this experiment, cards of equal width and height are created using margin, padding, border, border-radius and background colour. The display: inline-block property puts the cards side by side.
+
+Explanation:
+1. This experiment designs a product card layout using the CSS box model.
+2. The universal selector sets box-sizing to border-box, so padding and border do not increase the card size.
+3. The wrapper has a fixed width and margin: 0 auto, which keeps all the cards in the centre of the page.
+4. Every card has a fixed width and height, so all the cards look equal in size.
+5. The padding creates space between the card border and its content.
+6. The border and border-radius give a light blue rounded border to each card.
+7. The margin separates one card from the other cards.
+8. The image inside the card uses width 100% and a fixed height.
+9. The price is shown in bold red colour and the button has padding, border and background colour.
+10. The header and footer use padding and background colours, and the page background is light grey.
+
+Conclusion:
+Thus, a product card layout was designed using margins, padding, borders, backgrounds, width, height and the box-sizing property. The experiment showed how the box model controls the size and spacing of every element.
+
+We also understood that the border-box value of box-sizing makes the layout work easily and predictably.
+
+Learning Outcome:
+We learned the parts of the CSS box model and used margin, padding, border, background, width, height and box-sizing to design product cards.

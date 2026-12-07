@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Registration Form with Validation</title>
+</head>
+<body>
+
+<h1 align="center">Student Registration (with Validation)</h1>
+<p align="center"><img src="images/register.jpg" width="700" height="132" alt="Registration banner"></p>
+<p align="center">Fields marked with * are compulsory.</p>
+<hr>
+
+<form action="#" method="post">
+
+<p>Full Name *:
+<input type="text" name="fullname" placeholder="Enter your full name" required minlength="3" maxlength="30" autofocus>
+</p>
+<p>Roll Number *:
+<input type="text" name="roll" placeholder="10 digit roll number" required pattern="[0-9]{10}" title="Enter exactly 10 digits">
+</p>
+<p>Email *:
+<input type="email" name="email" placeholder="name@example.com" required>
+</p>
+<p>Mobile Number *:
+<input type="tel" name="mobile" placeholder="10 digit mobile" required pattern="[6-9][0-9]{9}" maxlength="10" title="Mobile number must start with 6, 7, 8 or 9">
+</p>
+<p>Password *:
+<input type="password" name="pass" placeholder="Minimum 8 characters" required minlength="8" maxlength="16">
+</p>
+<p>Age *:
+<input type="number" name="age" min="17" max="30" required>
+(between 17 and 30)
+</p>
+<p>Date of Birth *:
+<input type="date" name="dob" min="1996-01-01" max="2009-12-31" required>
+</p>
+<p>Percentage in 12th *:
+<input type="number" name="percent" min="45" max="100" step="0.1" required>
+</p>
+<p>Personal Website:
+<input type="url" name="site" placeholder="https://example.com">
+</p>
+<p>Gender *:
+<input type="radio" name="gender" value="male" required> Male
+<input type="radio" name="gender" value="female"> Female
+<input type="radio" name="gender" value="other"> Other
+</p>
+<p>Course *:
+<select name="course" required>
+<option value="">-- Select Course --</option>
+<option value="cse">B.E. (CSE)</option>
+<option value="ece">B.E. (ECE)</option>
+</select>
+</p>
+<p>Address *:<br>
+<textarea name="address" rows="3" cols="45" required minlength="10" maxlength="120" placeholder="Enter your full address"></textarea>
+</p>
+<p><input type="checkbox" name="agree" required> I accept the terms and conditions *</p>
+<p>
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+</p>
+</form>
+
+<h3>Validation Rules Used</h3>
+<ul>
+<li>required - field cannot be empty</li>
+<li>minlength and maxlength - limits the number of characters</li>
+<li>min and max - limits the number range</li>
+<li>pattern - checks the value with a rule</li>
+<li>type="email", "tel", "url" - checks the format</li>
+</ul>
+<hr>
+<p align="center"><small>Created by Arpit Kaushal (2610990410)</small></p>
+</body>
+</html>

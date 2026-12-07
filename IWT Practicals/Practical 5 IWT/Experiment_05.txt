@@ -1,0 +1,36 @@
+Experiment No. 5.
+
+Aim:
+To design a college event webpage using HTML5 elements such as headings, paragraphs, images, hyperlinks, lists, tables, and semantic elements to display event information.
+
+Theory:
+A college event webpage is used to give information about an event such as a technical fest. It tells the students about the date, venue, activities and the schedule. HTML5 gives many elements to present this information in a clear and attractive way.
+
+- Headings and Paragraphs: <h1> to <h6> and <p> present the event name and its description.
+- Images: The <img> tag displays the event banner and photographs. The src attribute gives the path of the picture, alt gives the alternative text, and width and height set the size.
+- Hyperlinks: The <a> tag links to the college website or opens an email using mailto:.
+- Lists: <ul> is used for the highlights of the event and <ol> for the registration steps.
+- Tables: A table is the best way to show the event schedule with the day, time, event and place.
+- Semantic Elements: <header>, <section> and <footer> divide the page into meaningful parts.
+
+The event page of Tech Fest 2026 is created in this experiment. It combines all the elements learned in the earlier experiments into one complete webpage. The images make the page attractive, the schedule table makes the information easy to read, and the semantic elements make the code well organised.
+
+Explanation:
+1. This experiment designs a webpage for the college event Tech Fest 2026.
+2. The header section shows the event name, the banner image, the date and the venue.
+3. The About section explains the purpose of the event in a paragraph.
+4. The Highlights section lists the main activities of the event using an unordered list.
+5. Three images are placed below the list to make the page attractive.
+6. The Event Schedule section uses a table to show the day, time, event name and place.
+7. The table heading cells use the th tag and a grey background colour.
+8. The How to Register section uses an ordered list to explain the steps.
+9. The hyperlinks open the college website and the email address of the organisers.
+10. The footer shows the organiser details and the name of the student who created the page.
+
+Conclusion:
+In this experiment, a college event webpage was designed using headings, paragraphs, images, hyperlinks, lists, tables and semantic elements. The output shows all the event information in a neat and organised form.
+
+The experiment helped us to combine many HTML5 elements into one complete webpage and understand how a real event page is created.
+
+Learning Outcome:
+We learned to combine headings, images, lists, tables, hyperlinks and semantic elements in one complete event webpage.

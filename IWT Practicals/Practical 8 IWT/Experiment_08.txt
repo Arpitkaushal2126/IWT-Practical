@@ -1,0 +1,46 @@
+Experiment No. 8.
+
+Aim:
+To design an online college course webpage using HTML5 metadata and basic SEO techniques.
+
+Theory:
+Metadata is data about data. In HTML, metadata gives information about the webpage to the browser and to the search engines. It is written inside the <head> section and is not displayed on the page.
+
+- <title>: Shows the page title in the browser tab and in the search results.
+- <meta charset="UTF-8">: Defines the character encoding of the page.
+- <meta name="description">: A short summary of the page shown below the title in the search results.
+- <meta name="keywords">: Important words related to the page.
+- <meta name="author">: Name of the person who created the page.
+- <meta name="robots">: Tells the search engines whether to index the page and follow the links.
+- <meta name="viewport">: Makes the page fit properly on mobile screens.
+- <link rel="canonical">: Shows the main address of the page.
+
+SEO (Search Engine Optimization) means improving a webpage so that it appears higher in the search results. Some basic SEO techniques are:
+- Use a clear and unique <title> and meta description.
+- Use only one <h1> heading and then <h2> and <h3> in the correct order.
+- Write meaningful alt text for every image.
+- Use descriptive link text instead of words like "click here".
+- Use semantic elements such as header, nav, main and footer.
+- Write useful content with the keywords used naturally.
+
+In this experiment, an online web development course page is created in which the metadata tags are written in the head section and the SEO techniques are used in the body section.
+
+Explanation:
+1. This experiment creates an online web development course page using metadata and basic SEO techniques.
+2. The title tag contains the course name and an important keyword.
+3. The meta description gives a short summary of the course for the search engines.
+4. The meta keywords, author and robots tags give extra information about the page.
+5. The viewport meta tag makes the page suitable for mobile devices.
+6. The canonical link tells the preferred address of the page.
+7. The body has only one h1 heading, followed by h2 headings in proper order.
+8. Every image has a meaningful alt text which helps the search engines and screen readers.
+9. The course details are shown in a table and the learning topics in a list.
+10. The link text "Enroll in the web development course today" is descriptive, which is a good SEO practice.
+
+Conclusion:
+Thus, an online course webpage was designed using HTML5 metadata and basic SEO techniques. The head section contains the title, description, keywords, author, robots, viewport and canonical tags, and the body uses proper headings, alt text and descriptive links.
+
+This experiment showed that metadata and SEO make a webpage easy to find and use for both the search engines and the users.
+
+Learning Outcome:
+We learned the use of meta tags in the head section and the basic SEO techniques that help search engines to understand a webpage.

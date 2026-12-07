@@ -1,0 +1,38 @@
+Experiment No. 9.
+
+Aim:
+To design and develop a college student portal webpage using HTML5.
+
+Theory:
+A student portal is a website where students can see their personal information, attendance, time table, results and notices. It gives all the important academic information at one place. A portal page is made using many HTML5 elements together.
+
+- <header> and <nav>: Show the portal banner, the welcome message and the menu links.
+- <main> and <section>: Divide the content into parts such as Profile, Attendance, Time Table and Result.
+- <table>: Shows the attendance, the weekly time table and the result in rows and columns.
+- <th> and <td>: Heading cells and data cells of the table.
+- <ul> and <li>: Show the notices of the notice board.
+- <a>: Links to the sections of the page and to the college website.
+- <img>: Shows the banner of the portal.
+- <footer>: Shows the closing information of the portal.
+
+The id attribute is given to every section so that the navigation links can jump directly to it. The align and bgcolor attributes of the table give a neat look to the data without using any CSS. In this experiment, a complete student portal page of the student is designed using HTML5.
+
+Explanation:
+1. This experiment develops a student portal webpage using HTML5.
+2. The header shows the portal banner and the welcome message with the name of the student.
+3. The nav element has links that jump to the profile, attendance, time table, result and notice sections.
+4. The Student Profile section shows the name, roll number, course, semester, university and batch in a table.
+5. The Attendance section shows the classes held, classes attended and the percentage of every subject.
+6. The Weekly Time Table section shows the subjects of every day in a table.
+7. The Latest Result section shows the marks and grades of the subjects.
+8. The Notice Board section displays the important notices in an unordered list.
+9. A link is given to open the official university website.
+10. The footer shows the portal name and the name and roll number of the student.
+
+Conclusion:
+Thus, a college student portal webpage was designed and developed using HTML5. The webpage uses semantic elements, tables, lists, images and hyperlinks to present the information in an organised way.
+
+This experiment helped us to join many HTML5 elements together to make a real-life webpage.
+
+Learning Outcome:
+We learned to develop a complete multi-section portal page using semantic elements, tables, lists, images and links.

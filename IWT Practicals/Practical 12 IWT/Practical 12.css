@@ -1,0 +1,26 @@
+/* ELEMENT selectors */
+body { font-family: Arial, sans-serif; background-color: #eef2f7; margin: 0; padding: 20px 60px; }
+h1 { text-align: center; color: #0d47a1; }
+h2 { color: #b71c1c; }
+h3 { color: #1b5e20; margin-top: 0; }
+img { border-radius: 50%; border: 4px solid #0d47a1; }
+/* CLASS selector */
+.card { background: white; padding: 18px 25px; margin: 15px auto; border-left: 6px solid #1565c0; }
+.highlight { background-color: yellow; display: inline-block; padding: 4px 8px; }
+.note { color: purple; }
+/* ID selector */
+#special { color: white; background-color: orangered; padding: 6px; }
+#student-name { font-size: 32px; }
+/* SPECIFICITY : ID (#special2) is stronger than class (.note) */
+#special2 { color: teal; font-weight: bold; }
+/* ATTRIBUTE selectors */
+a[target="_blank"] { color: green; font-weight: bold; }
+input[type="text"] { border: 2px solid blue; }
+input[type="email"] { border: 2px solid orange; }
+input[type="submit"] { background: #1565c0; color: white; }
+/* COMBINED selectors */
+.card ul li { color: black; } /* descendant */
+ul > li.main-skill { color: red; font-weight: bold; } /* child + class */
+h2, h3 { font-family: Georgia, serif; } /* group */
+/* INHERITANCE : children get the style of the parent */
+.inherit { color: darkmagenta; font-style: italic; font-size: 18px; }

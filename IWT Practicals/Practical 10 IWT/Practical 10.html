@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible Webpage - Student Feedback</title>
+</head>
+<body>
+
+<!-- Skip link for keyboard users -->
+<a href="#maincontent">Skip to main content</a>
+
+<header>
+<h1 align="center">Student Feedback Page</h1>
+<p align="center"><img src="images/access.jpg" width="760" height="170" alt="Banner: web pages that everyone can use"></p>
+</header>
+<nav aria-label="Main navigation">
+<p align="center">
+<a href="#about" accesskey="a" title="Go to the about section">About</a> |
+<a href="#table" accesskey="t" title="Go to the course table">Courses</a> |
+<a href="#feedback" accesskey="f" title="Go to the feedback form">Feedback</a>
+</p>
+</nav>
+<hr>
+<main id="maincontent">
+<section id="about">
+<h2>About this Page</h2>
+<p>This page is made using <abbr title="HyperText Markup Language">HTML</abbr> accessibility techniques. It uses proper headings, text for images, labels for form fields and a table with headings, so that all users and screen readers can use it easily.</p>
+<ul>
+<li>Language of the page is set using the lang attribute</li>
+<li>Every image has meaningful alternative text</li>
+<li>Every form field has a label</li>
+</ul>
+</section>
+<section id="table">
+<h2>Course Feedback Summary</h2>
+<table border="1" cellpadding="8" cellspacing="0" width="100%">
+<caption>Student rating of courses (out of 5)</caption>
+<tr>
+<th scope="col">Course</th>
+<th scope="col">Teacher</th>
+<th scope="col">Rating</th>
+</tr>
+<tr><th scope="row">Web Technologies</th><td>Prof. Kamal Dhanda</td><td align="center">4.8</td></tr>
+<tr><th scope="row">Programming in C</th><td>Mr. Rahul Verma</td><td align="center">4.6</td></tr>
+<tr><th scope="row">Mathematics</th><td>Dr. Neha Sharma</td><td align="center">4.4</td></tr>
+</table>
+</section>
+<section id="feedback">
+<h2>Give Your Feedback</h2>
+<form action="#" method="post">
+<p><label for="name">Your Name:</label>
+<input type="text" id="name" name="name" size="30"></p>
+<p><label for="email">Your Email:</label>
+<input type="email" id="email" name="email" size="30"></p>
+<p><label for="course">Select Course:</label>
+<select id="course" name="course">
+<option>Web Technologies</option>
+<option>Programming in C</option>
+<option>Mathematics</option>
+</select></p>
+<fieldset>
+<legend>How was your experience?</legend>
+<input type="radio" id="good" name="exp" value="good"><label for="good"> Good</label>
+<input type="radio" id="avg" name="exp" value="avg"><label for="avg"> Average</label>
+<input type="radio" id="poor" name="exp" value="poor"><label for="poor"> Poor</label>
+</fieldset>
+<p><label for="msg">Your Comments:</label><br>
+<textarea id="msg" name="msg" rows="4" cols="50"></textarea></p>
+<p><input type="submit" value="Send Feedback"></p>
+</form>
+</section>
+</main>
+<footer>
+<hr>
+<p align="center"><small>Created by Arpit Kaushal (2610990410)</small></p>
+</footer>
+</body>
+</html>

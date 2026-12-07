@@ -1,0 +1,45 @@
+Experiment No. 3.
+
+Aim:
+Build a department webpage using semantic HTML5 elements such as header, nav, section, article, aside, and footer.
+
+Theory:
+HTML5 introduced a wide range of semantic elements that clearly describe their purpose and meaning to both the browser and the developer. Instead of using only <div> blocks everywhere, we can divide the page into logical parts such as header, navigation, content and footer. This makes the webpage easier to read, maintain and understand.
+
+A department webpage is a practical example where semantic elements are very useful. The page has a heading area, navigation links, main content, side notices and a footer.
+
+- Header (<header>): Represents the top part of a webpage. It usually contains the department name, logo, or an introductory banner.
+- Navigation (<nav>): Defines a block of navigation links that lead to other sections or pages such as About, Courses and Faculty.
+- Main (<main>): Holds the main and unique content of the page.
+- Section (<section>): Represents a thematic grouping of content, for example the About section or the Courses section.
+- Article (<article>): Used for independent, self-contained content such as a news item or the details of one faculty member.
+- Aside (<aside>): Represents content that is related to the main content but is placed on the side, such as notices or quick links.
+- Footer (<footer>): Represents the bottom part of the page and usually has contact details and copyright text.
+
+Advantages of semantic HTML:
+- Improved accessibility: screen readers can understand the structure of the page.
+- Better SEO: search engines understand the importance of each part of the page.
+- Cleaner code: the code is easy to read and maintain compared to many nested div tags.
+- Meaningful structure: developers can quickly find which part of the code does what.
+
+In this experiment, a department webpage is created that uses all the main semantic elements along with headings, paragraphs, lists and images.
+
+Explanation:
+1. This experiment builds the webpage of the Department of Computer Science and Engineering using semantic HTML5 elements.
+2. The header element contains the main heading, the university name and the campus image.
+3. The nav element contains the links to the different sections of the page.
+4. The main element holds the central content of the department page.
+5. The About section explains the department and its objectives.
+6. The Courses section lists the programmes offered using an unordered list.
+7. The Faculty section uses article elements, and each article describes one faculty member.
+8. The News section uses article elements for independent news items such as placements and hackathon.
+9. The Facilities section shows images of the laboratory, library and sports ground with a list of facilities.
+10. The aside element shows quick notices, and the footer element shows the contact details and copyright line.
+
+Conclusion:
+In this experiment, a department webpage was built using the semantic HTML5 elements header, nav, main, section, article, aside and footer. The experiment demonstrated that semantic elements give a clear meaning to every part of the page.
+
+Using semantic elements makes the webpage better organised, more accessible and easier for search engines to understand. This knowledge will be helpful for designing professional webpages.
+
+Learning Outcome:
+We learned how to divide a webpage into meaningful parts using semantic HTML5 elements and understood the advantages of semantic HTML over simple div blocks.

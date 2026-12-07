@@ -1,0 +1,40 @@
+Experiment No. 6.
+
+Aim:
+To design a student registration form using HTML5 form elements such as text fields, email fields, radio buttons, checkboxes, dropdown lists, date fields, and submit and reset buttons.
+
+Theory:
+A form is used to collect information from the user, such as name, e-mail address and course. Forms are used in registration pages, login pages, feedback pages and online admissions. The form is created using the <form> tag and the information entered by the user is sent to the server.
+
+- <form>: The container of all form fields. The action attribute gives the page that receives the data and the method attribute (get or post) tells how the data is sent.
+- <input type="text">: A single line text box for names and other short text.
+- <input type="email">: A text box that accepts an e-mail address.
+- <input type="password">: Hides the typed characters with dots.
+- <input type="date">: Shows a calendar to select a date.
+- <input type="radio">: Lets the user select only one option from a group. All radio buttons of a group have the same name.
+- <input type="checkbox">: Lets the user select one or more options.
+- <select> and <option>: Create a dropdown list.
+- <textarea>: A multi-line text box for long text like an address.
+- <input type="submit"> and <input type="reset">: The submit button sends the form, and the reset button clears all the entered values.
+
+The name attribute is very important because the server uses it to identify the data of every field. The value attribute stores the value that is sent when the option is selected. In this experiment a complete student registration form is created using all these elements.
+
+Explanation:
+1. This experiment creates a student registration form using HTML5 form elements.
+2. The form starts with the form tag, and all the fields are written inside it.
+3. Text fields are used to enter the full name, father's name and phone number.
+4. The email field accepts the email address of the student, and the password field hides the typed characters.
+5. The date field shows a calendar to choose the date of birth.
+6. Radio buttons with the same name are used so that only one gender can be selected.
+7. The dropdown lists are used to select the course and the semester.
+8. Checkboxes allow the student to select more than one hobby.
+9. The textarea is used to enter the full address in many lines.
+10. The Submit button sends the form and the Reset button clears all the entered details; the output screenshot shows the form filled with sample data.
+
+Conclusion:
+Thus, a student registration form was successfully designed using HTML5 form elements. The form contains text fields, email field, password field, radio buttons, checkboxes, dropdown lists, date field, textarea, and submit and reset buttons.
+
+This experiment helped us understand how a webpage collects information from the user and how different input types are used for different kinds of data.
+
+Learning Outcome:
+We learned to create forms and to use different input types, radio buttons, checkboxes, dropdown lists, textarea and the submit and reset buttons.

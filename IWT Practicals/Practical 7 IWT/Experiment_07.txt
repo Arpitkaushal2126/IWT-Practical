@@ -1,0 +1,39 @@
+Experiment No. 7.
+
+Aim:
+To design and implement a student registration form using HTML5 form validation attributes.
+
+Theory:
+Form validation means checking the data entered by the user before it is sent to the server. It makes sure that the user does not leave a field empty and that the data is in the correct format. HTML5 provides built-in validation attributes, so the browser itself checks the data and shows an error message without any extra programming.
+
+- required: The field cannot be left empty.
+- minlength and maxlength: Set the minimum and maximum number of characters allowed in a text field.
+- min and max: Set the smallest and the largest value allowed in a number or date field.
+- step: Sets the interval of the allowed numbers, for example 0.1.
+- pattern: Checks the value with a regular expression. For example [0-9]{10} allows exactly ten digits.
+- placeholder: Shows a hint inside the empty field.
+- title: Shows a helpful message about the pattern.
+- autofocus: Puts the cursor in the field when the page opens.
+- Input types email, tel, url and number: Automatically check the format of the value.
+
+When the user presses the Submit button, the browser checks all the fields. If any field is wrong, the form is not submitted and a message is displayed near that field, for example "Please fill out this field" or "Please match the requested format". In this experiment, a registration form is created in which every field uses a suitable validation attribute.
+
+Explanation:
+1. This experiment creates a student registration form that uses the HTML5 validation attributes.
+2. The name field uses required, minlength and maxlength, so it needs 3 to 30 characters.
+3. The roll number field uses the pattern attribute so that exactly ten digits are accepted.
+4. The email field uses type email, so the browser checks the email format.
+5. The mobile field uses pattern and maxlength, so the number must start with 6, 7, 8 or 9 and have ten digits.
+6. The password field uses minlength and maxlength, so it needs 8 to 16 characters.
+7. The age and percentage fields use min, max and step to allow only a valid range of numbers.
+8. The date field uses min and max to allow only a valid birth date.
+9. The website field uses type url, and the radio, dropdown and checkbox are marked required.
+10. If any rule is not followed, the browser stops the form and shows an error message when Register is clicked.
+
+Conclusion:
+Thus, a student registration form was implemented using the HTML5 form validation attributes required, minlength, maxlength, min, max, pattern and special input types. The browser checks the data automatically before the form is submitted.
+
+This experiment showed that HTML5 validation makes forms reliable and user friendly without writing any extra code.
+
+Learning Outcome:
+We learned to apply the HTML5 validation attributes to form fields and understood how the browser checks the data before submission.

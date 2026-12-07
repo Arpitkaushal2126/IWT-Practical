@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Profile - CSS Selectors</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Profile</h1>
+
+<div class="card">
+<img src="images/profile.jpg" alt="Profile photo" width="150" height="150">
+<h2 id="student-name">Arpit Kaushal</h2>
+<p class="highlight">B.E. (CSE) | Chitkara University</p>
+<p>Roll No: 2610990410</p>
+</div>
+<div class="card">
+<h3>About Me</h3>
+<p>I am a first year CSE student. I like coding and web design.</p>
+<p class="note">This paragraph uses a class selector (.note).</p>
+<p id="special">This paragraph uses an ID selector (#special).</p>
+<p class="note" id="special2">This paragraph has both class and ID.</p>
+</div>
+<div class="card">
+<h3>Skills</h3>
+<ul>
+<li>HTML5</li>
+<li class="main-skill">CSS3</li>
+<li>C Programming</li>
+<li class="main-skill">Problem Solving</li>
+</ul>
+</div>
+<div class="card">
+<h3>Links and Contact</h3>
+<p><a href="https://www.chitkara.edu.in/" target="_blank">College Website (opens in new tab)</a></p>
+<p><a href="https://www.google.com/">Normal Link</a></p>
+<form>
+<input type="text" placeholder="Your name">
+<input type="email" placeholder="Your email">
+<input type="submit" value="Send">
+</form>
+</div>
+<div class="card">
+<h3>Specificity and Inheritance</h3>
+<div class="inherit">
+<p>This text inherits font and color from its parent div.</p>
+<span>Span also inherits the same style.</span>
+</div>
+</div>
+</body>
+</html>

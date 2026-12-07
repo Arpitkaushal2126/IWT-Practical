@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Form</title>
+</head>
+<body>
+
+<h1 align="center">Student Registration Form</h1>
+<p align="center"><img src="images/register.jpg" width="700" height="132" alt="Registration banner"></p>
+<p align="center">Please fill in all the details carefully and click on the Submit button.</p>
+<hr>
+
+<form action="#" method="post">
+<h3>Personal Details</h3>
+<p>Full Name: <input type="text" name="fullname" size="30"></p>
+<p>Father's Name: <input type="text" name="fathername" size="30"></p>
+<p>Email Address: <input type="email" name="email" size="30"></p>
+<p>Password: <input type="password" name="password"></p>
+<p>Phone Number: <input type="text" name="phone"></p>
+<p>Date of Birth: <input type="date" name="dob"></p>
+<p>Gender:
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+<input type="radio" name="gender" value="other"> Other
+</p>
+<h3>Course Details</h3>
+<p>Select Course:
+<select name="course">
+<option value="">-- Select --</option>
+<option value="cse">B.E. (CSE)</option>
+<option value="ece">B.E. (ECE)</option>
+<option value="me">B.E. (Mechanical)</option>
+<option value="ce">B.E. (Civil)</option>
+</select>
+</p>
+<p>Semester:
+<select name="semester">
+<option>1st Semester</option>
+<option>2nd Semester</option>
+<option>3rd Semester</option>
+</select>
+</p>
+<p>Hobbies:
+<input type="checkbox" name="hobby" value="reading"> Reading
+<input type="checkbox" name="hobby" value="coding"> Coding
+<input type="checkbox" name="hobby" value="sports"> Sports
+<input type="checkbox" name="hobby" value="music"> Music
+</p>
+<p>Address:<br>
+<textarea name="address" rows="4" cols="45"></textarea>
+</p>
+<p><input type="checkbox" name="agree"> I confirm that all the above details are correct.</p>
+<p>
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</p>
+</form>
+<hr>
+<p align="center"><small>Created by Arpit Kaushal (2610990410)</small></p>
+</body>
+</html>

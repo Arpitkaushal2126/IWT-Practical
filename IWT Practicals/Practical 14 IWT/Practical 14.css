@@ -1,0 +1,48 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background-color: #fff8e1; }
+/* Flex container : row direction, space between, center alignment */
+.top {
+ display: flex;
+ flex-direction: row;
+ justify-content: space-between;
+ align-items: center;
+ background-color: #e65100;
+ color: white;
+ padding: 20px 40px;
+}
+.menu-nav { display: flex; gap: 25px; }
+.menu-nav a { color: white; text-decoration: none; font-weight: bold; }
+.title { text-align: center; color: #bf360c; margin: 25px 0 10px 0; }
+/* Menu : wrap items and keep gap between them */
+.menu {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ gap: 22px;
+ padding: 20px 40px;
+}
+/* Each item : flex-direction column and flexible size */
+.item {
+ display: flex;
+ flex-direction: column;
+ flex: 1 1 190px;
+ max-width: 270px;
+ background: white;
+ border: 1px solid #ffcc80;
+ border-radius: 8px;
+ overflow: hidden;
+}
+.item img { width: 100%; height: 150px; }
+.info {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ padding: 12px;
+ gap: 6px;
+}
+.info h3 { color: #4e342e; font-size: 17px; }
+.info p { color: #6d4c41; font-size: 14px; }
+.info span { color: white; background: #e65100; padding: 4px 14px; border-radius: 15px;
+ font-weight: bold; }
+.foot { text-align: center; background: #3e2723; color: white; padding: 18px;
+ margin-top: 20px; line-height: 1.6; }

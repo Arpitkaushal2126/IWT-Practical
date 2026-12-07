@@ -1,0 +1,74 @@
+Experiment No. 1.
+
+Aim:
+Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Theory:
+
+Client-Server Architecture:-
+Client-Server Architecture is a model in which a client requests services or resources from a server, and the server provides the requested services, resources, or data. A client may be a computer, laptop, mobile phone, or a web browser, while the server is a powerful computer that stores websites, files, and databases and provides them over a network.
+
+Working of Client-Server Architecture:-
+Client-Server Architecture works on the request-response principle. When a user types a website address in the browser, the browser sends a request through the Internet to the web server. The server receives and processes the request. If required, it communicates with a database to collect the needed information. The server then sends the response back to the browser, and the browser displays the result (the webpage) to the user.
+
+Components of Client-Server Architecture:-
+- Client: The user-side device or application (for example Google Chrome) that requests services or resources from the server.
+- Server: The computer that receives client requests, processes them, and provides the required webpages, files, or data.
+- Network: The communication path (Internet or LAN) between the client and the server.
+- Database: The place where the information required by the application is stored and managed.
+
+HTTP (HyperText Transfer Protocol):
+HTTP stands for HyperText Transfer Protocol. It is the communication protocol used between a web browser (client) and a web server. HTTP follows the request-response model and is stateless, which means every request is treated as a new and independent request. Its secure version is HTTPS, which encrypts the data using SSL/TLS.
+
+HTTP Request and HTTP Response:
+HTTP Request: It is sent by the client to the web server to ask for a resource or service. For example, when a user opens a webpage, the browser sends a GET request to the server. A request contains the request line (method and URL), headers, and sometimes a body.
+
+HTTP Response: It is sent by the server after receiving and processing the client's request. It contains the status line (status code), headers, and the body, which is the requested resource such as an HTML page or an image.
+
+HTTP Status Codes:
+HTTP status codes tell the result of an HTTP request.
+- 1xx - Informational: The request is received and the process is continuing.
+- 2xx - Success: The request was successfully received and processed (for example 200 OK).
+- 3xx - Redirection: Further action or redirection is required (for example 301, 302).
+- 4xx - Client Error: The request has an error, such as 404 Not Found.
+- 5xx - Server Error: The server failed to complete a valid request (for example 500).
+
+Browser Developer Tools (DevTools):
+Browser Developer Tools are built-in tools in web browsers that help developers inspect, debug, and analyse webpages. They are opened with the F12 key or Ctrl + Shift + I. Important panels are Elements (view and edit HTML/CSS), Console (JavaScript messages and errors), Sources (view source files), Network (monitor HTTP requests and responses), Performance (loading speed analysis), and Application (storage and cookies).
+
+Network Tab:
+The Network tab records every request made by the browser while a page loads, such as the HTML file, images, CSS and JavaScript files. For each request it shows the Name, Status, Type, Initiator, Size, Time and a Waterfall chart. Clicking on any request opens the Headers section, which shows the Request URL, Request Method, Status Code, Remote Address and the request and response headers.
+
+Procedure:
+- Open Google Chrome and visit a website (or a local webpage).
+- Press F12 to open Browser Developer Tools.
+- Click on the Network tab.
+- Refresh the page (F5) so that the network activity is recorded.
+- Observe the list of HTTP requests shown in the Network tab.
+- Click on any request (for example the .html file) from the list.
+- Open the Headers section.
+- Note the Request URL, Request Method and Status Code.
+- Observe the request headers and response headers.
+
+Role of the Network Tab in Debugging:
+The Network tab helps developers examine the communication between the browser and the server. It is useful for finding missing resources (404 errors), failed requests, slow files and communication problems. By analysing the network activity, a developer understands how different files are loaded when a page opens and can fix common website problems.
+
+Explanation:
+1. A local web server was started and the webpage was opened in the browser, so the browser acted as the client and the local server acted as the web server.
+2. The Developer Tools were opened using the F12 key and the Network tab was selected.
+3. The page was refreshed so that all requests were recorded in the Network tab.
+4. The list shows the requested files: the HTML document (index.html) and the image file (profile.jpg).
+5. The Status column shows 200 for the files that were found, which means the request was successful.
+6. One extra request to a missing page was made on purpose, and it shows the status 404 (Not Found) in red colour.
+7. The Type column shows whether the resource is a document or an image.
+8. The Size and Time columns show how big each file is and how fast it was loaded.
+9. In the Headers section, the Request URL, Request Method (GET) and Status Code (200 OK) are visible.
+10. The response headers show the Content-Type, Content-Length, Date and the Server software that sent the file.
+
+Conclusion:
+In this experiment, we studied the client-server architecture and understood how clients and servers communicate over a network. We learned how HTTP requests are sent by the client and how the server responds with the requested resources. Using Browser Developer Tools, we observed HTTP requests and responses, including status codes and other important details.
+
+This experiment helped us understand the basic working of web communication and the request-response cycle, which is the foundation of web development.
+
+Learning Outcome:
+Through this experiment, we learned how to open Browser Developer Tools, use the Network tab, and inspect HTTP requests and responses. We understood the importance of request methods, status codes, and response information in web communication.

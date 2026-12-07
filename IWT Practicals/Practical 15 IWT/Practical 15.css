@@ -1,0 +1,40 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+/* rem and em : relative units */
+html { font-size: 16px; }
+body { font-family: Arial, sans-serif; background: #eceff1; font-size: 1rem; }
+/* vh and vw : viewport units */
+.masthead {
+ height: 18vh;
+ min-height: 110px;
+ background: #b71c1c;
+ color: white;
+ text-align: center;
+ padding-top: 2.5vh;
+}
+.masthead h1 { font-size: 4vw; }
+.masthead p { font-size: 1.1em; margin-top: 0.5em; }
+.navbar { display: flex; background: #212121; }
+.navbar a { color: white; text-decoration: none; padding: 1em 1.5em; flex: 1;
+ text-align: center; }
+/* % : percentage widths */
+.layout { display: flex; width: 94%; margin: 1.5em auto; gap: 1.5em; }
+.news { width: 70%; }
+.side { width: 30%; background: white; padding: 1.2em; align-self: flex-start; }
+.side h3 { color: #b71c1c; margin-bottom: 0.6em; }
+.side ul { margin: 0 0 1.5em 1.2em; line-height: 1.8; }
+.story { display: flex; gap: 1.2em; background: white; margin-bottom: 1.2em; padding: 1em; }
+.story img { width: 40%; height: 150px; }
+.story h2 { font-size: 1.3rem; color: #263238; margin-bottom: 0.5em; }
+.story p { color: #546e7a; line-height: 1.5; }
+.foot { background: #212121; color: white; text-align: center; padding: 1.2em; }
+/* Breakpoints : media queries */
+@media (max-width: 800px) {
+ .layout { flex-direction: column; }
+ .news, .side { width: 100%; }
+ .masthead h1 { font-size: 7vw; }
+}
+@media (max-width: 500px) {
+ .story { flex-direction: column; }
+ .story img { width: 100%; }
+ .navbar { flex-direction: column; }
+}

@@ -1,0 +1,47 @@
+Experiment No. 11.
+
+Aim:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Theory:
+CSS (Cascading Style Sheets) is used to design and style HTML webpages. HTML gives the structure of the page, and CSS gives the colours, fonts, spacing and layout. A CSS rule has a selector and a declaration block, for example p { color: red; }, where p is the selector, color is the property and red is the value.
+
+Three ways to add CSS:
+- Inline CSS: Written inside the style attribute of an HTML tag. It affects only that one element.
+- Internal CSS: Written inside the <style> tag in the head section. It affects the whole page.
+- External CSS: Written in a separate .css file and linked using <link rel="stylesheet" href="style.css">. It can be used by many pages.
+
+Selectors:
+Selectors choose the elements to style. The element selector (p) selects all paragraphs, the class selector (.box) selects elements with that class, and the id selector (#main) selects one element with that id.
+
+Colors:
+Colours can be written as names (red), hexadecimal codes (#1e88e5), rgb(255, 120, 0) or hsl(140, 70%, 35%). The color property sets the text colour and background-color sets the background.
+
+Units:
+- px - fixed pixels.
+- % - percent of the parent element.
+- em - relative to the font size of the parent.
+- rem - relative to the font size of the root element.
+
+Typography and text styling:
+Typography properties are font-family, font-size, font-weight and font-style. Text styling properties are text-align, text-transform, text-decoration, letter-spacing, word-spacing, line-height and text-shadow.
+
+Explanation:
+1. This experiment styles a webpage using inline, internal and external CSS.
+2. The header and body are styled in the external file style.css (background colour, font and spacing).
+3. The first paragraph is styled using inline CSS with the style attribute and appears in red bold text.
+4. The green headings and the green box are styled using internal CSS written in the style tag.
+5. The purple text is styled using a class selector written in the external CSS file.
+6. The four words in the Colours section show the colour name, hex, rgb and hsl methods.
+7. The Units section shows boxes of fixed pixel width, percentage width and em and rem font sizes.
+8. The Typography section shows four different font families, sizes and weights.
+9. Text styling such as uppercase, underline, letter spacing, word spacing, line height and text shadow is shown.
+10. The dark footer is styled in the external CSS file, so all three types of CSS work together in the same page.
+
+Conclusion:
+Thus, a webpage was styled using inline, internal and external CSS. The experiment demonstrated selectors, colours, units, typography and basic text styling.
+
+We understood that external CSS is the best method for big websites, internal CSS is good for a single page and inline CSS is used for a quick change of one element.
+
+Learning Outcome:
+We learned the three ways of adding CSS to HTML and the use of selectors, colours, units and typography properties.

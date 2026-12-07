@@ -1,0 +1,41 @@
+Experiment No. 10.
+
+Aim:
+To design and develop an accessible webpage using HTML5 accessibility techniques.
+
+Theory:
+Web accessibility means designing webpages so that everyone can use them, including people with visual, hearing, motor or learning difficulties. These users may use screen readers, keyboards or other special tools. An accessible page is also easier for all other users and for the search engines.
+
+Some important HTML5 accessibility techniques are:
+- lang attribute: <html lang="en"> tells the screen reader the language of the page.
+- Alternative text: The alt attribute of <img> describes the picture for blind users.
+- Proper headings: Headings are used in the correct order (h1, h2, h3) so that users can understand the structure.
+- Semantic landmarks: header, nav, main and footer help the screen reader users to move quickly in the page.
+- Labels for forms: The <label for="id"> is connected with the input id, so that the field name is read aloud and clicking the label selects the field.
+- Fieldset and legend: Group the related form controls such as radio buttons.
+- Table accessibility: <caption> and <th scope="col/row"> help to understand the table data.
+- ARIA label: aria-label gives a name to a navigation area.
+- Skip link: A link at the top that lets keyboard users skip to the main content.
+- title, accesskey and <abbr>: Give extra help text, keyboard shortcuts and the full form of the abbreviations.
+
+In this experiment, a student feedback page is designed using all these techniques so that it can be used by every person using a mouse, a keyboard or a screen reader.
+
+Explanation:
+1. This experiment designs an accessible student feedback webpage using HTML5 accessibility techniques.
+2. The html tag has the lang attribute, so the screen reader knows the language of the page.
+3. A skip link is placed at the top, which helps keyboard users to jump to the main content.
+4. The header, nav, main and footer landmarks divide the page into clear areas.
+5. The banner image has a meaningful alt text.
+6. The navigation links have the title and accesskey attributes, and the nav has an aria-label.
+7. The abbr tag explains the full form of HTML when the user moves the mouse over it.
+8. The table has a caption, and its heading cells use the scope attribute.
+9. Every form field has a label connected with the for and id attributes.
+10. The radio buttons are grouped using fieldset and legend, and the page has proper heading order.
+
+Conclusion:
+Thus, an accessible webpage was designed and developed using HTML5 accessibility techniques such as the lang attribute, alt text, semantic landmarks, labels, table headings, ARIA label and a skip link.
+
+This experiment showed that accessible webpages can be used by all people, and good accessibility also improves the quality of the webpage.
+
+Learning Outcome:
+We learned to use the accessibility techniques of HTML5 so that a webpage can be used easily with a keyboard and a screen reader.

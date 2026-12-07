@@ -1,0 +1,47 @@
+Experiment No. 2.
+
+Aim:
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Theory:
+HTML5 is the fifth and latest version of HyperText Markup Language, which is the backbone of all webpages. It was introduced to give better support for multimedia, semantic elements, and accessibility. HTML5 is platform-independent, which means a webpage written in HTML5 can run on any browser or device without modification. A webpage is a structured document that the browser reads and displays.
+
+The structure of an HTML5 document is divided into two main parts:
+- Head Section: It contains information about the webpage (metadata) such as the title, character set and other settings. This information is not directly shown on the page. For example, the <title> tag defines the text shown in the browser tab and <meta charset> defines the character encoding.
+- Body Section: It contains the actual content visible to users, such as headings, paragraphs, images, links, tables and forms.
+
+Every HTML5 document starts with the <!DOCTYPE html> declaration, which tells the browser that the page is written in HTML5. The <html lang="en"> tag is the root element and the lang attribute tells the language of the page.
+
+Headings: Headings <h1> to <h6> define titles and subtitles. <h1> is the most important heading and is usually used once for the main title, while <h6> is the least important. Headings organise the content and are also used by search engines to understand the page.
+
+Paragraphs: The <p> tag represents a block of text. It makes the content readable by dividing it into small parts. Paragraphs can contain inline formatting tags such as bold or italic.
+
+Text Formatting: HTML provides tags like <b> for bold, <i> for italic, <u> for underline and <mark> for highlighted text. These tags help in emphasising the important words of the page.
+
+Comments: Comments are written as <!-- comment -->. They are notes for the programmer which are ignored by the browser. Comments make the code easy to understand.
+
+Hyperlinks: Hyperlinks are created using the anchor tag <a href="...">. They connect one page to another page, to an external website, or to a particular section of the same page using the id attribute and # symbol.
+
+Images and Line Break: The <img> tag is used to show an image using the src and alt attributes, and the <hr> tag draws a horizontal line to separate the sections of the page.
+
+In summary, by combining headings, paragraphs, text formatting, comments and hyperlinks, we can create a simple and well-structured personal profile webpage using only HTML5.
+
+Explanation:
+1. This experiment creates a simple personal profile webpage of the student using only HTML5 tags.
+2. The page starts with the DOCTYPE declaration and the html, head and body tags, which form the basic document structure.
+3. The title tag shows the name of the page in the browser tab.
+4. The main heading displays the student name, and the smaller headings show the course and sections.
+5. The profile photograph is added with the img tag and a clear alt text.
+6. The introduction, education and hobbies sections are written using paragraph tags.
+7. The bold, italic, underline and mark tags are used to format important words.
+8. An HTML comment is written in the code to explain the parts of the page; it is not visible in the output.
+9. Hyperlinks connect the page to the college website and to other sections of the same page.
+10. The horizontal lines separate the sections, so the page looks neat and well organised.
+
+Conclusion:
+Thus, a personal profile webpage was successfully created using HTML5. The experiment demonstrated the use of headings, paragraphs, text formatting, comments, and hyperlinks. We confirmed that HTML5 provides a simple yet powerful way to design webpages that are structured, readable and easy to navigate.
+
+This experiment also shows the importance of basic HTML elements in the foundation of web development. The skills learned here will be useful in the next experiments where lists, tables, forms and semantic elements will be used.
+
+Learning Outcome:
+We learned the basic structure of an HTML5 document and how to use headings, paragraphs, text formatting tags, comments and hyperlinks to build a complete profile page.

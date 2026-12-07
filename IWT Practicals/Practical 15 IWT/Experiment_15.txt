@@ -1,0 +1,42 @@
+Experiment No. 15.
+
+Aim:
+Create a responsive news portal using viewport units, relative units, breakpoints, and media queries.
+
+Theory:
+A responsive webpage adjusts its layout automatically to the screen size of the device, such as a mobile, a tablet or a desktop. The page must contain the viewport tag <meta name="viewport" content="width=device-width, initial-scale=1.0">, so that the mobile browser uses the real screen width.
+
+Viewport units:
+- vw: 1% of the viewport width.
+- vh: 1% of the viewport height.
+- vmin and vmax: 1% of the smaller or the larger side of the viewport.
+
+Relative units:
+- %: Percentage of the parent element.
+- em: Relative to the font size of the parent element.
+- rem: Relative to the font size of the root (html) element.
+
+Breakpoints and Media Queries:
+A breakpoint is the screen width at which the layout changes. It is written using a media query, for example @media (max-width: 800px) { ... }. The rules inside the media query are applied only when the screen width is 800 pixels or less. In this experiment the news and the sidebar are placed side by side on a large screen, and they come one below the other on a tablet. On a small mobile screen, the news image goes above the text and the menu becomes a vertical list.
+
+The common breakpoints are 1200px (large screen), 800px (tablet) and 500px (mobile).
+
+Explanation:
+1. This experiment creates a responsive campus news portal using CSS.
+2. The masthead uses the vh unit for height and the vw unit for the heading size, so it changes with the screen size.
+3. The rem and em units are used for font sizes, padding and margins, which are relative units.
+4. The percentage widths make the news area 70% and the sidebar 30% of the layout width.
+5. The navigation bar uses flexbox, and all the five menu links share the space equally.
+6. Each news story has an image and text placed side by side using flexbox.
+7. The Trending Now sidebar lists the latest headlines and quick links.
+8. The first media query at 800px changes the layout to a single column.
+9. The second media query at 500px puts the story image above the text and the menu in a vertical list.
+10. The viewport meta tag in the head makes the page display correctly on mobile devices.
+
+Conclusion:
+Thus, a responsive news portal was created using viewport units, relative units, breakpoints and media queries. The layout changes automatically for desktop, tablet and mobile screens.
+
+This experiment showed that responsive design is very important for modern websites, because users open websites on many different devices.
+
+Learning Outcome:
+We learned to use viewport and relative units and to write media queries and breakpoints so that a webpage works on every screen size.

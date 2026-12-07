@@ -1,0 +1,36 @@
+Experiment No. 14.
+
+Aim:
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Theory:
+CSS Flexbox (Flexible Box Layout) is a one-dimensional layout system used to arrange items in a row or a column. It is easy to align the items, to give equal spacing and to make the layout responsive. A flex layout has a flex container (the parent) and flex items (its children). Flexbox is started with display: flex; on the container.
+
+- flex-direction: Sets the direction of the main axis: row (default), column, row-reverse or column-reverse.
+- justify-content: Aligns items along the main axis: flex-start, center, space-between, space-around.
+- align-items: Aligns items along the cross axis: stretch, center, flex-start, flex-end.
+- flex-wrap: Allows the items to move to the next line when there is not enough space (wrap).
+- gap: Gives equal space between the flex items.
+- flex (flex-grow, flex-shrink, flex-basis): Controls how the items grow, shrink and what their starting size is, e.g. flex: 1 1 190px.
+
+A food menu is a good example of flexbox. All the dishes are placed in one flex container with flex-wrap: wrap. Each dish card has a minimum size and grows to fill the free space, so on a smaller screen the cards automatically move to the next line, which makes the page responsive.
+
+Explanation:
+1. This experiment develops a responsive food menu page for Tasty Bites Cafe using CSS Flexbox.
+2. The top header uses display: flex with justify-content: space-between, so the cafe name is at the left and the menu links are at the right.
+3. The navigation links are placed in a flex row with a gap between them.
+4. The align-items: center property centres the name and the links vertically.
+5. The menu container uses display: flex and flex-wrap: wrap so the dishes move to the next line when there is no space.
+6. The justify-content: center property keeps every row of dishes in the middle of the page.
+7. The gap property gives equal spacing between all the dish cards.
+8. Each dish card uses flex-direction: column to place the image above the text.
+9. The flex: 1 1 190px value gives each card a base size and lets it grow, so the cards fill the row equally.
+10. The last row has only two dishes and they stay at the centre, and on a narrow screen the cards re-arrange automatically.
+
+Conclusion:
+Thus, a responsive food menu page was developed using CSS Flexbox. The experiment demonstrated flex-direction, justify-content, align-items, flex-wrap, gap and flex sizing.
+
+Flexbox makes it very easy to arrange, align and space the items, and it helps to build layouts that adjust to different screen sizes.
+
+Learning Outcome:
+We learned to use CSS Flexbox properties for alignment, spacing, direction, wrapping and sizing to build a responsive layout.

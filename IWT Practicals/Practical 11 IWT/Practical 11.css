@@ -1,0 +1,37 @@
+/* External CSS file : style.css */
+body {
+ font-family: Arial, sans-serif;
+ background-color: #f5f7fa;
+ margin: 0;
+ color: #333333;
+}
+header {
+ background-color: #1565c0;
+ color: white;
+ text-align: center;
+ padding: 30px 10px;
+}
+header h1 { margin: 0 0 10px 0; font-size: 36px; }
+.container { width: 85%; margin: 20px auto; background: white; padding: 20px 30px; }
+.external-text {
+ color: purple;
+ font-size: 18px;
+ background-color: #f3e5f5;
+ padding: 12px;
+}
+.red { color: red; }
+.hex { color: #1e88e5; }
+.rgb { color: rgb(255, 120, 0); }
+.hsl { color: hsl(140, 70%, 35%); }
+.unit { background-color: #ffe0b2; margin: 8px 0; padding: 10px; }
+.px { width: 400px; }
+.percent { width: 70%; }
+.em { font-size: 1.5em; }
+.rem { font-size: 1.3rem; }
+.t1 { font-family: Arial; font-weight: bold; text-align: center; font-size: 20px; }
+.t2 { font-family: Georgia; font-style: italic; text-transform: uppercase;
+ letter-spacing: 3px; }
+.t3 { font-family: "Courier New"; text-decoration: underline; line-height: 2; }
+.t4 { font-family: Verdana; text-shadow: 2px 2px 3px grey; word-spacing: 10px;
+ font-size: 20px; }
+footer { background-color: #263238; color: white; text-align: center; padding: 15px; }
